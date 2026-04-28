@@ -1,4 +1,4 @@
 # PoC-HideSys-Driver
-PoC de um driver que usa sua liberdade no espaço do Kernel para interceptar funções de leitura e ocultar drivers maliciosos.
+PoC of a driver that uses its freedom in Kernel space to intercept read functions and hide malicious drivers.
 
-**Driver criado para fins educacionais, não me responsabilizo por uso indevido. Para se proteger contra algo desse tipo, mantenha seus sistemas sempre atualizados e o antivírus sempre ativo.**
+**Driver created for educational purposes, I am not responsible for misuse. To protect against something like this, keep your systems up to date and your antivirus always active.**
